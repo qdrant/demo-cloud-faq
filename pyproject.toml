@@ -6,7 +6,7 @@ authors = ["George Panchuk"]
 
 [tool.poetry.dependencies]
 python = ">=3.8,<3.10"
-torch = "^1.11.0"
+torch = ">=1.11,<3.0"
 quaterion = "^0.1.22"
 sentence-transformers = "^2.2.0"
 pandas = "^1.4.2"
